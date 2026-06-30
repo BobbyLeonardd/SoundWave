@@ -1,66 +1,140 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
+  <img src="public/assets/images/soundwave-icon.svg" alt="SoundWave Logo" width="120">
+  
+  # SoundWave
+  
+  **A Modern E-Commerce Platform for Musical Instruments**
+  
+  [![Laravel](https://img.shields.io/badge/Laravel-10.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+  [![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
+  [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.x-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com)
+  [![Vite](https://img.shields.io/badge/Vite-4.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+</div>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<br/>
 
-## About Laravel
+SoundWave is a full-featured web-based information and sales system specifically designed for musical instruments. Built with Laravel 10, it offers a seamless shopping experience for customers and a robust management dashboard for administrators, integrated with real-time shipping cost calculation via RajaOngkir API.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## ✨ Features
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- 🛒 **Full E-Commerce Flow**: Browse products, add to cart, and checkout seamlessly.
+- 📦 **Shipping Integration**: Real-time shipping rates using RajaOngkir (Komerce) API.
+- 🔐 **Role-based Authentication**: Secure access levels for Super Admin, Admin, and Customers.
+- 🎛 **Admin Dashboard**: Comprehensive management of products, categories, orders, and users.
+- 📱 **Responsive Design**: Mobile-first UI built with Bootstrap 5.
+- ⚡ **Optimized Assets**: Lightning-fast asset compilation powered by Vite.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🛠 Tech Stack
 
-## Learning Laravel
+- **Backend**: PHP 8.1+, Laravel 10
+- **Frontend**: HTML5, CSS3, JS, Bootstrap 5, Vite
+- **Database**: MySQL / MariaDB
+- **Integration**: RajaOngkir API (via Komerce)
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## 🚀 Getting Started
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
-## Laravel Sponsors
+### Prerequisites
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+Make sure you have the following installed on your system:
+- [PHP >= 8.1](https://www.php.net/downloads)
+- [Composer](https://getcomposer.org/)
+- [Node.js & NPM](https://nodejs.org/)
+- [MySQL/MariaDB](https://www.mysql.com/) (usually via XAMPP or Laragon)
 
-### Premium Partners
+### Installation
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+1. **Clone the repository** (if you haven't already):
+   ```bash
+   git clone https://github.com/BobbyLeonardd/SoundWave.git
+   cd SoundWave
+   ```
 
-## Contributing
+2. **Install PHP dependencies**:
+   ```bash
+   composer install
+   ```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+3. **Install and build frontend assets**:
+   ```bash
+   npm install
+   npm run build
+   ```
 
-## Code of Conduct
+4. **Environment setup**:
+   Copy the `.env.example` file and configure your environment variables.
+   ```bash
+   cp .env.example .env
+   ```
+   Open the `.env` file and update your database credentials:
+   ```env
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=soundwave
+   DB_USERNAME=root
+   DB_PASSWORD=
+   ```
+   *Note: Add your RajaOngkir API credentials in the `.env` file for the shipping features to work.*
+   ```env
+   RAJAONGKIR_API_KEY=your_api_key_here
+   RAJAONGKIR_BASE_URL=https://rajaongkir.komerce.id/api/v1
+   RAJAONGKIR_ORIGIN_CITY_ID=72309
+   RAJAONGKIR_DEFAULT_WEIGHT=1000
+   ```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+5. **Generate application key**:
+   ```bash
+   php artisan key:generate
+   ```
 
-## Security Vulnerabilities
+6. **Create the database**:
+   Create a new database named `soundwave` in your MySQL server.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+7. **Run migrations and seeders**:
+   This will set up your database tables and populate them with initial data (including default accounts).
+   ```bash
+   php artisan migrate --seed
+   ```
+   *(Alternatively, you can import the provided `soundwave.sql` directly into your database).*
 
-## License
+8. **Link storage**:
+   Make sure uploaded images are accessible to the public.
+   ```bash
+   php artisan storage:link
+   ```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+9. **Serve the application**:
+   ```bash
+   php artisan serve
+   ```
+   The application will be accessible at `http://localhost:8000`.
+
+### 🔑 Default Accounts
+
+If you ran the seeders or imported the SQL file, you can log in with the following credentials:
+
+| Role | Email | Password |
+|------|-------|----------|
+| **Super Admin** | `superadmin@soundwave.com` | `password` |
+| **Admin** | `admin@soundwave.com` | `password` |
+| **Customer** | `customer@gmail.com` | `password` |
+
+---
+
+## 👨‍💻 Contributing
+
+Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is open-source software licensed under the [MIT license](https://opensource.org/licenses/MIT).
